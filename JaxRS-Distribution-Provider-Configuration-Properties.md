@@ -4,11 +4,13 @@ Jersey:  Config Name:  **ecf.jaxrs.jersey.server** (server/exporter), and **ecf.
 and<br>
 CXF:   Config Name:  **ecf.jaxrs.cxf.server (server/exporter), and **ecf.jaxrs.cxf.client** (client/importer)<br>
 
-For the servers, both of these providers have the same set of configuration properties:  ConfigName.protocol, ConfigName.hostname, ConfigName.port, ConfigName.pathPrefix, and ConfigName.urlPrefix.  For example:  
+For the servers, both of these providers have the same set of configuration properties:  ConfigName.protocol, ConfigName.hostname, ConfigName.port, ConfigName.pathPrefix, and ConfigName.urlPrefix.  
 
-**ecf.jaxrs.jersey.server.hostname** or **ecf.jaxrs.cxf.server.hostname**
+For example:  **ecf.jaxrs.jersey.server.hostname** or **ecf.jaxrs.cxf.server.hostname**
 
 Below are tables showing the property names, value types, and default values for Jersey and then CXF.
+
+Note that these configuration properties can be set as a System property, which will then be used for configuring the export of any/all remote services, or as a Service property, which will then be used for configuring and exporting **just that service instance**.
 
 ## Jersey Server Configuration Properties
 
