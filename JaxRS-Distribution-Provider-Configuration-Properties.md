@@ -8,9 +8,9 @@ For the servers, both of these providers have the same set of configuration prop
 
 For example:  **ecf.jaxrs.jersey.server.hostname** or **ecf.jaxrs.cxf.server.hostname**
 
-Below are tables showing the property names, value types, and default values for Jersey and then CXF.
+Below are tables showing the property names, value types, default values, and examples for Jersey and then CXF servers.
 
-Note that these configuration properties can be set as a System property, which will then be used for configuring the export of any/all remote services, or as a Service property, which will then be used for configuring and exporting **just that service instance**.
+Note that with these configuration properties they can either be set as a System property, which will then be used for configuring the export of any/all remote services, or as a Service property, which will then be used for configuring and exporting **just that service instance**.
 
 ## Jersey Server Configuration Properties
 
