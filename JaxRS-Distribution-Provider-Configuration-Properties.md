@@ -2,7 +2,7 @@ There are currently two JaxRS distribution providers:
 
 Jersey:  Config Name:  **ecf.jaxrs.jersey.server** (server/exporter), and **ecf.jaxrs.jersey.client** (client/importer)<br>
 and<br>
-CXF:   Config Name:  **ecf.jaxrs.cxf.server (server/exporter), and **ecf.jaxrs.cxf.client** (client/importer)<br>
+CXF:   Config Name:  **ecf.jaxrs.cxf.server** (server/exporter), and **ecf.jaxrs.cxf.client** (client/importer)<br>
 
 For the servers, both of these providers have the same set of configuration properties:  ConfigName.protocol, ConfigName.hostname, ConfigName.port, ConfigName.pathPrefix, and ConfigName.urlPrefix.  
 
